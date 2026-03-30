@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "name": "Nike Air Force 1",
+    "category": "Men",
+    "price": 120,
+    "image": "/images/products/shoe1.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Nike Air Max 90",
+    "category": "Women",
+    "price": 140,
+    "image": "/images/products/shoe2.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Nike Revolution 6",
+    "category": "Running",
+    "price": 95,
+    "image": "/images/products/shoe3.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Nike ZoomX",
+    "category": "Sports",
+    "price": 180,
+    "image": "/images/products/shoe4.jpg"
+  }
+]
